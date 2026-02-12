@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="docker_files_template">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/dockerfile/docker_files_template.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

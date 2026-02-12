@@ -1,0 +1,14 @@
+INFO  [2026-02-12 00:03:55] | 200 |    POST |      68.703µs | http://127.0.0.1/api/v1/system/user/resource-read |
+INFO  [2026-02-12 00:03:55] | 200 |    POST |      33.302µs | http://127.0.0.1/api/v1/system/common/config |
+INFO  [2026-02-12 00:03:55] | 200 |    POST |    1.560087ms | http://127.0.0.1/api/v1/things/product/info/index |
+INFO  [2026-02-12 00:03:57] | 200 |    POST |      82.879µs | http://127.0.0.1/api/v1/system/role/index |
+INFO  [2026-02-12 00:03:57] | 200 |    POST |      98.873µs | http://127.0.0.1/api/v1/system/user/index |
+INFO  [2026-02-12 00:03:59] | 200 |    POST |    1.829082ms | http://127.0.0.1/api/v1/things/product/info/index |
+INFO  [2026-02-12 00:04:04] | 200 |    POST |      2.3075ms | http://127.0.0.1/api/v1/things/product/info/create |
+INFO  [2026-02-12 00:04:04] | 200 |    POST |    1.239285ms | http://127.0.0.1/api/v1/things/product/info/index |
+INFO  [2026-02-12 00:04:08] | 200 |    POST |    3.208149ms | http://127.0.0.1/api/v1/things/product/info/delete |
+INFO  [2026-02-12 00:04:08] | 200 |    POST |    1.145241ms | http://127.0.0.1/api/v1/things/product/info/index |
+INFO  [2026-02-12 00:04:09] | 200 |    POST |      55.912µs | http://127.0.0.1/api/v1/system/user/resource-read |
+INFO  [2026-02-12 00:04:09] | 200 |    POST |      42.492µs | http://127.0.0.1/api/v1/system/common/config |
+INFO  [2026-02-12 00:04:10] | 200 |    POST |    1.546508ms | http://127.0.0.1/api/v1/things/product/info/index |
+INFO  [2026-02-12 00:04:11] | 200 |    POST |     968.358µs | http://127.0.0.1/api/v1/things/product/info/read |

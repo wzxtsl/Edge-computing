@@ -1,0 +1,112 @@
+- id: 0 # 优先级，数字越小优先级越低
+  host: "*"
+  path: "**" # 匹配相应路径
+  method: "*"
+  authorized_roles: # 允许访问的角色
+    - "*"
+  forbidden_roles: []
+  allow_anyone: true # 如果是登录接口或公开首页，设为true。需要登录的接口设为false。
+
+- id: 1
+  host: "*"
+  path: "/getInfo"
+  method: "{OPTIONS}"
+  authorized_roles:
+    - "admin"
+    - "user"
+  forbidden_roles: []
+  allow_anyone: false
+
+- id: 1
+  host: "*"
+  path: "/user**"
+  method: "{GET, POST, PUT, DELETE}"
+  authorized_roles:
+    - "admin"
+    - "user"
+  forbidden_roles: []
+  allow_anyone: false
+
+- id: 2
+  host: "*"
+  path: "/user"
+  method: "{GET, POST}"
+  authorized_roles:
+    - "admin"
+  forbidden_roles: []
+  allow_anyone: false
+
+- id: 2
+  host: "*"
+  path: "/user/*"
+  method: "{DELETE}"
+  authorized_roles:
+    - "admin"
+  forbidden_roles: []
+  allow_anyone: false
+
+- id: 1
+  host: "*"
+  path: "/competition**"
+  method: "{GET, POST, PUT, DELETE}"
+  authorized_roles:
+    - "admin"
+    - "user"
+  forbidden_roles: []
+  allow_anyone: false
+
+- id: 2
+  host: "*"
+  path: "/competition"
+  method: "{POST}"
+  authorized_roles:
+    - "admin"
+  forbidden_roles: []
+  allow_anyone: false
+
+- id: 2
+  host: "*"
+  path: "/competition/*"
+  method: "{PUT, DELETE}"
+  authorized_roles:
+    - "admin"
+  forbidden_roles: []
+  allow_anyone: false
+
+- id: 1
+  host: "*"
+  path: "/record"
+  method: "{GET}"
+  authorized_roles:
+    - "admin"
+    - "user"
+  forbidden_roles: []
+  allow_anyone: false
+
+- id: 2
+  host: "*"
+  path: "/competition/*/record/*"
+  method: "{PUT}"
+  authorized_roles:
+    - "docker"
+  forbidden_roles: []
+  allow_anyone: false
+
+- id: 2
+  host: "*"
+  path: "/competition/*/record/*"
+  method: "{DELETE}"
+  authorized_roles:
+    - "admin"
+  forbidden_roles: []
+  allow_anyone: false
+
+- id: 1
+  host: "*"
+  path: "/files"
+  method: "{GET}"
+  authorized_roles:
+    - "admin"
+    - "user"
+  forbidden_roles: []
+  allow_anyone: false
